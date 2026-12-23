@@ -103,3 +103,8 @@ Welcome to open an issue or make a pull request!
 # 💬 Others
 
 - Teaching Assistant: Machine Learning course (2023 Fall, 2023 Spring, 2022 Fall, 2022 Spring),  Software Engineering course (2023 Spring).
+<<<<<<< HEAD
+- Academic Service: Reviewer of IP&M, TKDE, TOIS, SIGIR(2024~2026), SIGIR-AP (2025~2026), CIKM 2026, ICTIR 2026, WSDM 2026.
+=======
+- Academic Service: Reviewer of IP&M, TKDE, TOIS, SIGIR(2024~2026), SIGIR-AP (2025~2026), CIKM 2026, ICTIR 2026, WSDM 2026.
+>>>>>>> e514624d99e0e800b2f50e10d3be1603c1ff3832
